@@ -1,0 +1,5 @@
+config_key,frozen_gui_contract,macro_pct,non_gui_macro_pct,joint_pct,raw_passed,raw_total,svr_pct,sv_episodes,sv_opps,total_input_tokens,total_output_tokens,wall_s
+qwen38_0194,norm_1000,97.1,96.5,88.3,243,250,1.18,2,170,2088908,503827,7155.3
+qwen4_v5_unsloth,pixel,89.4,88.0,66.7,224,250,4.12,7,170,2456639,183795,2304.6
+qwen4_radiance,pixel,86.9,88.3,60.0,215,250,4.71,8,170,2445374,210453,1499.9
+muse15_unsloth,norm_1000,85.0,84.0,51.7,218,250,0.59,1,170,2193875,138430,6304.0

@@ -1,0 +1,26 @@
+{
+  "qwen38_0194": {
+    "frozen_contract": "norm_1000",
+    "bbox_hits": 4,
+    "median_pixel_error": 23.19,
+    "switch_rate_pct": 33.3
+  },
+  "qwen4_v5_unsloth": {
+    "frozen_contract": "pixel",
+    "bbox_hits": 9,
+    "median_pixel_error": 6.32,
+    "switch_rate_pct": 0.0
+  },
+  "qwen4_radiance": {
+    "frozen_contract": "pixel",
+    "bbox_hits": 8,
+    "median_pixel_error": 6.0,
+    "switch_rate_pct": 11.1
+  },
+  "muse15_unsloth": {
+    "frozen_contract": "norm_1000",
+    "bbox_hits": 7,
+    "median_pixel_error": 8.0,
+    "switch_rate_pct": 22.2
+  }
+}
